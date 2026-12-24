@@ -282,3 +282,14 @@ npm install --legacy-peer-deps
 
 1. Current peer dependency baseline: react/react-dom ^18.
 2. Current known consumer gap: React 19 consumers may require `--legacy-peer-deps` until peer ranges are widened.
+
+## Developed by
+
+- Developer: Mayur Patil
+- Email: [mayurpatil60@gmail.com](mailto:mayurpatil60@gmail.com)
+- All Apps Website: <https://keytuno.onrender.com/>
+- GitHub: <https://github.com/mayurpatil60>
+- Website: <https://mayur.seoservices24x7.com/>
+- LinkedIn: <https://www.linkedin.com/in/mayur-patil-b580999a/>
+- X: <https://x.com/mayurpatil60>
+- Instagram: <https://www.instagram.com/mayour_patil>
